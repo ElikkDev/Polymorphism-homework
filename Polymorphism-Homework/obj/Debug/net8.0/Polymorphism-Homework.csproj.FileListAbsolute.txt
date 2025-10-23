@@ -1,0 +1,14 @@
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\bin\Debug\net8.0\Polymorphism-Homework.exe
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\bin\Debug\net8.0\Polymorphism-Homework.deps.json
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\bin\Debug\net8.0\Polymorphism-Homework.runtimeconfig.json
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\bin\Debug\net8.0\Polymorphism-Homework.dll
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\bin\Debug\net8.0\Polymorphism-Homework.pdb
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\obj\Debug\net8.0\Polymorphism-Homework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\obj\Debug\net8.0\Polymorphism-Homework.AssemblyInfoInputs.cache
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\obj\Debug\net8.0\Polymorphism-Homework.AssemblyInfo.cs
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\obj\Debug\net8.0\Polymorphism-Homework.csproj.CoreCompileInputs.cache
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\obj\Debug\net8.0\Polymorphism-Homework.dll
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\obj\Debug\net8.0\refint\Polymorphism-Homework.dll
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\obj\Debug\net8.0\Polymorphism-Homework.pdb
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\obj\Debug\net8.0\Polymorphism-Homework.genruntimeconfig.cache
+C:\Users\mursa\source\repos\Polymorphism-Homework\Polymorphism-Homework\obj\Debug\net8.0\ref\Polymorphism-Homework.dll

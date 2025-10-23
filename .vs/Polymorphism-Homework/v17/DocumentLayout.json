@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|c:\\users\\mursa\\source\\repos\\polymorphism-homework\\polymorphism-homework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|solutionrelative:polymorphism-homework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|c:\\users\\mursa\\source\\repos\\polymorphism-homework\\polymorphism-homework\\standardcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|solutionrelative:polymorphism-homework\\standardcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|c:\\users\\mursa\\source\\repos\\polymorphism-homework\\polymorphism-homework\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|solutionrelative:polymorphism-homework\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|c:\\users\\mursa\\source\\repos\\polymorphism-homework\\polymorphism-homework\\premiumcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|solutionrelative:polymorphism-homework\\premiumcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|c:\\users\\mursa\\source\\repos\\polymorphism-homework\\polymorphism-homework\\businesscard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53A5B594-B407-46B1-8D0D-524445155CB2}|Polymorphism-Homework\\Polymorphism-Homework.csproj|solutionrelative:polymorphism-homework\\businesscard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BusinessCard.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\BusinessCard.cs",
+              "RelativeDocumentMoniker": "Polymorphism-Homework\\BusinessCard.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\BusinessCard.cs",
+              "RelativeToolTip": "Polymorphism-Homework\\BusinessCard.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:26:19.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PremiumCard.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\PremiumCard.cs",
+              "RelativeDocumentMoniker": "Polymorphism-Homework\\PremiumCard.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\PremiumCard.cs",
+              "RelativeToolTip": "Polymorphism-Homework\\PremiumCard.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:26:02.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StandardCard.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\StandardCard.cs",
+              "RelativeDocumentMoniker": "Polymorphism-Homework\\StandardCard.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\StandardCard.cs",
+              "RelativeToolTip": "Polymorphism-Homework\\StandardCard.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:25:35.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\Card.cs",
+              "RelativeDocumentMoniker": "Polymorphism-Homework\\Card.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\Card.cs",
+              "RelativeToolTip": "Polymorphism-Homework\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:25:01.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\Program.cs",
+              "RelativeDocumentMoniker": "Polymorphism-Homework\\Program.cs",
+              "ToolTip": "C:\\Users\\mursa\\source\\repos\\Polymorphism-Homework\\Polymorphism-Homework\\Program.cs",
+              "RelativeToolTip": "Polymorphism-Homework\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T20:51:33.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
